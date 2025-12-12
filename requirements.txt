@@ -1,0 +1,6 @@
+# Lighter Python SDK
+git+https://github.com/elliottech/lighter-python.git
+
+# Загрузка переменных окружения из .env файла
+python-dotenv>=1.0.0
+
